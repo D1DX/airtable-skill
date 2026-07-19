@@ -1,6 +1,6 @@
 # Airtable Interface Designer — Internal API Specification
 
-Reverse-engineered from desktop app HAR capture (March 2026).
+Reverse-engineered from desktop app HAR capture.
 Base URL: `https://airtable.com`
 
 ---

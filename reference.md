@@ -583,7 +583,7 @@ Two supported paths exist for creating calculated fields. Pick per task:
 
 **Risk of this path:** the `/v0.3/column/` endpoints are not part of Airtable's public contract. Airtable can change the payload shape, add CSRF validation, or block non-browser clients without notice. If the browser UI still works but your script 4xx's, assume the payload shape drifted — re-capture a HAR and diff.
 
-Reverse-engineered from a browser HAR capture (April 2026). No `_csrf` token is required for these endpoints — only session cookies.
+Reverse-engineered from a browser HAR capture. No `_csrf` token is required for these endpoints — only session cookies.
 
 ### Endpoints
 
@@ -958,7 +958,7 @@ print("created", fid)
 
 ## Internal API — Personal Access Token Management
 
-The public REST API does not expose any PAT-management endpoints — listing, creating, regenerating, renaming, and revoking PATs are all UI-only as far as Airtable's public docs go. The Builder Hub uses internal `/v0.3/user/{userId}/...` endpoints for all five operations. Reverse-engineered from a HAR capture (May 2026, Builder Hub session).
+The public REST API does not expose any PAT-management endpoints — listing, creating, regenerating, renaming, and revoking PATs are all UI-only as far as Airtable's public docs go. The Builder Hub uses internal `/v0.3/user/{userId}/...` endpoints for all five operations. Reverse-engineered from a Builder Hub HAR capture.
 
 **When to use this:**
 - Programmatic rotation of PATs across many automations / consumers

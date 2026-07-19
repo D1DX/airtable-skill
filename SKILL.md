@@ -2,7 +2,7 @@
 name: airtable
 description: Unified Airtable skill — MCP, public REST API, internal web API, Omni AI, scripting, formulas, webhooks, automations, field types, and gotchas. Auto-triggers on any Airtable task.
 disable-model-invocation: false
-user-invocable: true
+user-invokable: true
 argument-hint: "task description"
 ---
 
@@ -10,7 +10,7 @@ argument-hint: "task description"
 
 Everything needed to work with Airtable: 6 methods, each with different strengths.
 
-**As of April 2026.** API keys deprecated Feb 2024 — use PATs only.
+API keys are deprecated — use PATs only.
 
 ---
 

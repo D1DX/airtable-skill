@@ -62,8 +62,8 @@ This skill works standalone but pairs well with an Airtable MCP server for live 
 ## Sources
 
 - **REST API & Scripting:** Verified against [Airtable Web API docs](https://airtable.com/developers/web/api/introduction) and production usage (60+ bases).
-- **Internal Web API:** Reverse-engineered from browser traffic (HAR captures, March 2026). Endpoints may change without notice.
-- **Omni AI:** Capabilities verified from [official Airtable documentation](https://support.airtable.com/docs/using-omni-ai-in-airtable) (April 2026).
+- **Internal Web API:** Reverse-engineered from browser traffic (HAR captures). Endpoints may change without notice.
+- **Omni AI:** Capabilities verified from [official Airtable documentation](https://support.airtable.com/docs/using-omni-ai-in-airtable).
 - **Formulas:** Verified against [Airtable formula reference](https://support.airtable.com/docs/formula-field-reference).
 
 ## Credits
